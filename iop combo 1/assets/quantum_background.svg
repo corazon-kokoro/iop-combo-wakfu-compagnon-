@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 740 420 520 540 580 860 310" stroke="#d4942a" stroke-opacity=".09" stroke-width="1.5"/>
+    <path d="m1480 180-300 230-130-50-310 260" stroke="#2da8d8" stroke-opacity=".08" stroke-width="1.5"/>
+    <path d="m180 330 170 120 90-70 130 90" stroke="#c43622" stroke-opacity=".07" stroke-width="1"/>
+    <path d="m1400 590-160 90-100-60-120 90" stroke="#8b63c7" stroke-opacity=".07" stroke-width="1"/>
+    <polygon points="800,190 845,235 800,280 755,235" stroke="#c43622" stroke-opacity=".11" stroke-width="1.5"/>
+    <polygon points="310,250 340,280 310,310 280,280" stroke="#2da8d8" stroke-opacity=".09" stroke-width="1.2"/>
+    <polygon points="1260,670 1295,705 1260,740 1225,705" stroke="#d4942a" stroke-opacity=".09" stroke-width="1.2"/>
+    <polygon points="1020,430 1042,452 1020,474 998,452" stroke="#8b63c7" stroke-opacity=".08" stroke-width="1"/>
+  </g>
+  <g fill="#f5f1e8" fill-opacity=".12">
+    <circle cx="220" cy="160" r="2"/>
+    <circle cx="610" cy="130" r="1.5"/>
+    <circle cx="980" cy="210" r="2"/>
+    <circle cx="1390" cy="460" r="1.5"/>
+    <circle cx="470" cy="760" r="2"/>
+    <circle cx="1120" cy="790" r="1.5"/>
+  </g>
+</svg>

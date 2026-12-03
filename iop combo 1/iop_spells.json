@@ -1,0 +1,273 @@
+{
+  "spells": [
+    {
+      "id": "epee_celeste",
+      "name": "Épée Céleste",
+      "icon": "assets/spells/slot_01.png",
+      "pa": 2,
+      "pm": 0,
+      "pw": 0,
+      "element": "Feu",
+      "in_action_bar": true
+    },
+    {
+      "id": "fulgur",
+      "name": "Fulgur",
+      "icon": "assets/spells/slot_02.png",
+      "pa": 3,
+      "pm": 0,
+      "pw": 0,
+      "element": "Feu",
+      "in_action_bar": true
+    },
+    {
+      "id": "super_iop_punch",
+      "name": "Super Iop Punch",
+      "icon": "assets/spells/slot_03.png",
+      "pa": 4,
+      "pm": 0,
+      "pw": 0,
+      "element": "Feu",
+      "in_action_bar": true
+    },
+    {
+      "id": "jugement",
+      "name": "Jugement",
+      "icon": "assets/spells/slot_04.png",
+      "pa": 1,
+      "pm": 0,
+      "pw": 0,
+      "element": "Feu",
+      "in_action_bar": true
+    },
+    {
+      "id": "colere_de_iop",
+      "name": "Colère de Iop",
+      "icon": "assets/spells/slot_05.png",
+      "pa": 6,
+      "pm": 0,
+      "pw": 1,
+      "element": "Feu",
+      "in_action_bar": true
+    },
+    {
+      "id": "ravage",
+      "name": "Ravage",
+      "icon": "assets/spells/slot_10.png",
+      "pa": 5,
+      "pm": 0,
+      "pw": 0,
+      "element": "Terre",
+      "in_action_bar": false
+    },
+    {
+      "id": "charge",
+      "name": "Charge",
+      "icon": "assets/spells/slot_09.png",
+      "pa": 1,
+      "pm": 0,
+      "pw": 0,
+      "element": "Terre",
+      "in_action_bar": true
+    },
+    {
+      "id": "fendoir",
+      "name": "Fendoir",
+      "icon": "assets/spells/slot_08.png",
+      "pa": 3,
+      "pm": 0,
+      "pw": 0,
+      "element": "Terre",
+      "in_action_bar": true
+    },
+    {
+      "id": "roknocerok",
+      "name": "Roknocerok",
+      "icon": "assets/spells/slot_07.png",
+      "pa": 4,
+      "pm": 0,
+      "pw": 0,
+      "element": "Terre",
+      "in_action_bar": false
+    },
+    {
+      "id": "ebranler",
+      "name": "Ébranler",
+      "icon": "assets/spells/slot_06.png",
+      "pa": 2,
+      "pm": 0,
+      "pw": 0,
+      "element": "Terre",
+      "in_action_bar": true
+    },
+    {
+      "id": "jabs",
+      "name": "Jabs",
+      "icon": "assets/spells/slot_11.png",
+      "pa": 3,
+      "pm": 0,
+      "pw": 0,
+      "element": "Air",
+      "in_action_bar": false
+    },
+    {
+      "id": "rafale",
+      "name": "Rafale",
+      "icon": "assets/spells/slot_12.png",
+      "pa": 1,
+      "pm": 0,
+      "pw": 0,
+      "element": "Air",
+      "in_action_bar": false
+    },
+    {
+      "id": "torgnole",
+      "name": "Torgnole",
+      "icon": "assets/spells/slot_13.png",
+      "pa": 2,
+      "pm": 0,
+      "pw": 0,
+      "element": "Air",
+      "in_action_bar": false
+    },
+    {
+      "id": "tannee",
+      "name": "Tannée",
+      "icon": "assets/spells/slot_14.png",
+      "pa": 4,
+      "pm": 0,
+      "pw": 0,
+      "element": "Air",
+      "in_action_bar": true
+    },
+    {
+      "id": "epee_de_iop",
+      "name": "Épée de Iop",
+      "icon": "assets/spells/slot_15.png",
+      "pa": 3,
+      "pm": 0,
+      "pw": 0,
+      "element": "Air",
+      "in_action_bar": false
+    },
+    {
+      "id": "eventrail",
+      "name": "Éventrail",
+      "icon": "assets/spells/eventrail.png",
+      "pa": 0,
+      "pm": 1,
+      "pw": 0,
+      "element": "Neutre",
+      "in_action_bar": true
+    },
+    {
+      "id": "uppercut",
+      "name": "Uppercut",
+      "icon": "assets/spells/uppercut.png",
+      "pa": 0,
+      "pm": 0,
+      "pw": 1,
+      "element": "Neutre",
+      "in_action_bar": true
+    },
+    {
+      "id": "bond",
+      "name": "Bond",
+      "icon": "assets/spells/bond.png",
+      "pa": 4,
+      "pm": 0,
+      "pw": 0,
+      "element": "Neutre",
+      "in_action_bar": false,
+      "combo_eligible": false
+    },
+    {
+      "id": "etendard_de_bravoure",
+      "name": "Étendard de bravoure",
+      "icon": "assets/spells/etendard.png",
+      "pa": 2,
+      "pm": 0,
+      "pw": 0,
+      "element": "Neutre",
+      "in_action_bar": true,
+      "combo_eligible": false
+    },
+    {
+      "id": "heure_de_gloire",
+      "name": "Heure de gloire",
+      "icon": "assets/spells/heure_de_gloire.png",
+      "pa": 3,
+      "pm": 0,
+      "pw": 0,
+      "element": "Neutre",
+      "in_action_bar": false,
+      "combo_eligible": false
+    },
+    {
+      "id": "maitrise_d_armes",
+      "name": "Maîtrise d'Armes",
+      "icon": "assets/spells/maitrise_d_armes.png",
+      "pa": 2,
+      "pm": 0,
+      "pw": 0,
+      "element": "Neutre",
+      "in_action_bar": false,
+      "combo_eligible": false
+    },
+    {
+      "id": "posture",
+      "name": "Posture",
+      "icon": "assets/spells/posture.png",
+      "pa": 2,
+      "pm": 0,
+      "pw": 1,
+      "element": "Neutre",
+      "in_action_bar": false,
+      "combo_eligible": false
+    },
+    {
+      "id": "vertu",
+      "name": "Vertu",
+      "icon": "assets/spells/vertu.png",
+      "pa": 2,
+      "pm": 0,
+      "pw": 1,
+      "element": "Neutre",
+      "in_action_bar": true,
+      "combo_eligible": false
+    },
+    {
+      "id": "duel",
+      "name": "Duel",
+      "icon": "assets/spells/duel.png",
+      "pa": 1,
+      "pm": 0,
+      "pw": 0,
+      "element": "Neutre",
+      "in_action_bar": false,
+      "combo_eligible": false
+    },
+    {
+      "id": "amplification",
+      "name": "Amplification",
+      "icon": "assets/spells/amplification.png",
+      "pa": 0,
+      "pm": 2,
+      "pw": 2,
+      "element": "Neutre",
+      "in_action_bar": true,
+      "combo_eligible": false
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "icon": "assets/spells/focus.png",
+      "pa": 2,
+      "pm": 0,
+      "pw": 0,
+      "element": "Neutre",
+      "in_action_bar": false,
+      "combo_eligible": false
+    }
+  ]
+}

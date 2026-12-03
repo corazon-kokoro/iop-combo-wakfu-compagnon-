@@ -1,0 +1,102 @@
+[
+  {
+    "ended_at": "2026-12-01 04:07:14 +0100",
+    "eligible_casts": 12,
+    "combo_casts": 12,
+    "spell_usage": {
+      "Éventrail": {
+        "eligible_casts": 3,
+        "combo_casts": 3
+      },
+      "Uppercut": {
+        "eligible_casts": 4,
+        "combo_casts": 4
+      },
+      "Fulgur": {
+        "eligible_casts": 1,
+        "combo_casts": 1
+      },
+      "Jugement": {
+        "eligible_casts": 3,
+        "combo_casts": 3
+      },
+      "Épée Céleste": {
+        "eligible_casts": 1,
+        "combo_casts": 1
+      }
+    }
+  },
+  {
+    "ended_at": "2026-12-01 04:13:17 +0100",
+    "eligible_casts": 5,
+    "combo_casts": 5,
+    "spell_usage": {
+      "Éventrail": {
+        "eligible_casts": 2,
+        "combo_casts": 2
+      },
+      "Épée Céleste": {
+        "eligible_casts": 1,
+        "combo_casts": 1
+      },
+      "Jugement": {
+        "eligible_casts": 1,
+        "combo_casts": 1
+      },
+      "Charge": {
+        "eligible_casts": 1,
+        "combo_casts": 1
+      }
+    }
+  },
+  {
+    "ended_at": "2026-12-01 04:25:31 +0100",
+    "eligible_casts": 9,
+    "combo_casts": 9,
+    "spell_usage": {
+      "Charge": {
+        "eligible_casts": 1,
+        "combo_casts": 1
+      },
+      "Jugement": {
+        "eligible_casts": 1,
+        "combo_casts": 1
+      },
+      "Épée Céleste": {
+        "eligible_casts": 1,
+        "combo_casts": 1
+      },
+      "Éventrail": {
+        "eligible_casts": 4,
+        "combo_casts": 4
+      },
+      "Uppercut": {
+        "eligible_casts": 2,
+        "combo_casts": 2
+      }
+    }
+  },
+  {
+    "ended_at": "2026-12-01 04:34:28 +0100",
+    "eligible_casts": 19,
+    "combo_casts": 19,
+    "spell_usage": {
+      "Éventrail": {
+        "eligible_casts": 7,
+        "combo_casts": 7
+      },
+      "Uppercut": {
+        "eligible_casts": 8,
+        "combo_casts": 8
+      },
+      "Fulgur": {
+        "eligible_casts": 2,
+        "combo_casts": 2
+      },
+      "Jugement": {
+        "eligible_casts": 2,
+        "combo_casts": 2
+      }
+    }
+  }
+]

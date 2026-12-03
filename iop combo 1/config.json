@@ -1,0 +1,19 @@
+{
+  "log_path": "C:/Users/marie/AppData/Roaming/zaap2/repositories/production/wakfu/main/windows/logs/logs/wakfu.log",
+  "character_name": "Stuhi-Deta",
+  "current_pa": 12,
+  "current_pm": 7,
+  "current_pw": 9,
+  "auto_reset_on_complete": true,
+  "active_passives": [],
+  "preferred_elements": [
+    "Terre",
+    "Feu"
+  ],
+  "overlay_enabled": true,
+  "overlay_locked": true,
+  "overlay_position": [
+    1170,
+    778
+  ]
+}

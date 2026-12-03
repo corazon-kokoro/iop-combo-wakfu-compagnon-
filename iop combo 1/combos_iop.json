@@ -1,0 +1,29 @@
+{
+  "combos": [
+    {
+      "name": "Combo de préparation",
+      "cost_steps": ["1PM", "1PM", "1PW"],
+      "description": "Le dernier sort applique 20 niveaux de Préparation."
+    },
+    {
+      "name": "Combo de poussée",
+      "cost_steps": ["1PA", "1PA", "2PA"],
+      "description": "Le dernier sort pousse la cible de 2 cases et inflige des dommages de collision."
+    },
+    {
+      "name": "Combo Vol de vie",
+      "cost_steps": ["1PM", "3PA", "3PA"],
+      "description": "Le dernier sort restitue des PV équivalant à 150 % des dommages infligés."
+    },
+    {
+      "name": "Combo PA",
+      "cost_steps": ["1PW", "3PA", "1PW", "1PA"],
+      "description": "Le dernier sort donne 2 PA autour du Iop."
+    },
+    {
+      "name": "Combo dommages",
+      "cost_steps": ["2PA", "1PA", "1PM"],
+      "description": "Le dernier sort inflige des dommages supplémentaires."
+    }
+  ]
+}
